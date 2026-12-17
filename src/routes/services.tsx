@@ -1,0 +1,6 @@
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { ArrowUpRight, Plus } from 'lucide-react';
+import { services, pageHead } from '@/lib/site-content';
+import { ConnectBanner } from '@/components/site-layout';
+export const Route=createFileRoute('/services')({head:()=>pageHead('Our Services','Eight integrated service areas connecting institutional growth, education, industry and opportunity.'),component:Services});
+function Services(){return <main><section className="page-intro wrap"><span className="eyebrow">OUR SERVICES</span><h1>Everything institutions need to <em>move forward.</em></h1><p>One integrated institutional growth partner. Eight connected service areas. Explore the possibilities, then shape a partnership around your goals.</p></section><section className="wrap services-list">{services.map((s,i)=><details key={s.title} open={i===0}><summary><span className="service-number">0{i+1}</span><div><h2>{s.title}</h2><p>{s.text}</p></div><Plus className="details-plus"/></summary><div className="service-detail"><ul>{s.items.map(item=><li key={item}>{item}</li>)}</ul><Link to="/contact" className="text-link">Discuss this service <ArrowUpRight size={17}/></Link></div></details>)}</section><ConnectBanner/></main>}

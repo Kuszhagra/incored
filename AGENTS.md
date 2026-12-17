@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Use TanStack Start file routes for each public content page and shared header/footer in the root layout, so pages have distinct URLs and metadata.
+- Keep the supplied static brand content in src/lib/site-content.ts and reusable presentation in src/components; no account or persistent-data layer is needed for the brochure website.
