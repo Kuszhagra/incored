@@ -254,6 +254,11 @@ main{animation:page-in .6s ease backwards}
 .strip-message>span{font-size:13px;color:var(--soft)}
 .strip-message strong{font-family:var(--font-heading);font-size:20px;font-weight:400;font-style:italic;color:var(--copper)}
 
+/* Three-way ecosystem statement */
+.manifesto{padding-top:var(--section)}
+.manifesto-text{font-family:var(--font-heading);font-size:clamp(30px,4.7vw,66px);line-height:1.14;letter-spacing:-.025em;color:var(--cream);max-width:1080px;margin-top:28px;text-wrap:balance}
+.manifesto-note{font-size:17px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);max-width:520px}
+
 /* What we do */
 .what-section{padding-block:var(--section)}
 .section-heading{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}

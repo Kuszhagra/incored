@@ -19,9 +19,9 @@ const pillars = [
 ] as const;
 
 const audiences = [
-  { title: 'Colleges & Universities', text: 'Strengthen your institution with an integrated growth partnership.', to: '/institutions' },
-  { title: 'Students', text: 'Find experiences that take your education beyond the classroom.', to: '/students' },
-  { title: 'Corporates & Industry', text: 'Build meaningful connections with the talent of tomorrow.', to: '/industry' },
+  { title: 'Colleges & Universities', text: 'We take care of your admissions, internships, placements, marketing and events.', to: '/institutions' },
+  { title: 'Students', text: 'Get access to better opportunities, internships, industry exposure and placements.', to: '/students' },
+  { title: 'Corporates & Industry', text: 'Reach our partner colleges for hiring, internships, campus recruitment and brand promotions.', to: '/industry' },
   { title: 'Academic Partners', text: 'Expand learning through collaboration and knowledge exchange.', to: '/academic' },
 ] as const;
 
@@ -60,6 +60,14 @@ function Home() {
         <div><Users /><span><strong>Students</strong><small>Ready for what’s next</small></span></div>
         <div><Handshake /><span><strong>Industry</strong><small>Connected for impact</small></span></div>
         <div className="strip-message"><span>One ecosystem.</span><strong>Multiple possibilities.</strong></div>
+      </section>
+
+      <section className="manifesto wrap">
+        <span className="eyebrow">A THREE-WAY ECOSYSTEM</span>
+        <p className="manifesto-text">
+          We provide <em>colleges</em> with companies, <em>companies</em> with colleges and <em>students</em> with opportunities.
+        </p>
+        <p className="manifesto-note">Not just another consultancy or marketing agency.</p>
       </section>
 
       <section className="what-section wrap">

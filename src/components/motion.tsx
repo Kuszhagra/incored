@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 const REVEAL_SELECTOR = [
-  '.ecosystem-strip > div', '.section-heading', '.pillar', '.all-services', '.about-image', '.about-copy',
+  '.ecosystem-strip > div', '.manifesto > *', '.section-heading', '.pillar', '.all-services', '.about-image', '.about-copy',
   '.numbers-strip > *', '.audience-section > .eyebrow', '.audience-section > h2', '.audience-row', '.connect-banner',
   '.content-section > div:first-child', '.item-list > div', '.vision-grid article', '.partnership-note',
   '.services-list details', '.process-list article', '.process-list > h3', '.contact-section > h2',
