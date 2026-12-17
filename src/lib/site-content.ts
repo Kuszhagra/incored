@@ -24,3 +24,4 @@ export const vybora = {
   text: 'Every INCored event — education fairs, technical festivals, hackathons, entrepreneurship summits and campus activations — is conceived and produced with Vybora, our events partner.',
 } as const;
 export function pageHead(title:string,description:string){return {meta:[{title:`${title} | INCored`},{name:'description',content:description},{property:'og:title',content:`${title} | INCored`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};}
+export const marqueeWords = ['Admissions', 'Branding', 'Internships', 'Placements', 'Industry visits', 'Campus events', 'Skill development', 'Entrepreneurship'] as const;

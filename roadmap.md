@@ -6,3 +6,4 @@
 - [x] Fix the logo alignment in the top bar.
 - [x] Animate the phone menu when it closes, matching the opening.
 - [x] Name Vybora as the events partner and link to vybora.in.
+- [x] Rework every page with a layered background, interactive ecosystem diagram, moving service strip, cards and richer motion.

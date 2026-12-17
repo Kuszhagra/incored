@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 
 const REVEAL_SELECTOR = [
-  '.ecosystem-strip > div', '.manifesto > *', '.section-heading', '.pillar', '.all-services', '.about-image', '.about-copy',
-  '.numbers-strip > *', '.audience-section > .eyebrow', '.audience-section > h2', '.audience-row', '.connect-banner',
+  '.eco-copy > *', '.eco-diagram', '.section-heading', '.pillar', '.service-tile', '.about-image', '.about-copy',
+  '.numbers-strip > *', '.journey-head', '.journey-steps li', '.journey > .text-link',
+  '.audience-section > .eyebrow', '.audience-section > h2', '.audience-row', '.connect-banner',
   '.content-section > div:first-child', '.item-list > div', '.vision-grid article', '.partnership-note',
   '.services-list details', '.process-list article', '.process-list > h3', '.contact-section > h2', '.partner-panel',
   '.contact-grid article', '.contact-pending', '.footer-grid > div',
@@ -77,4 +78,39 @@ export function CountUp({ value, suffix = '' }: { value: number; suffix?: string
     return () => { io.disconnect(); cancelAnimationFrame(raf); };
   }, [value]);
   return <span ref={ref}>{shown}{suffix}</span>;
+}
+
+/** Mouse-led touches: a glow that follows the pointer, light inside cards and a gentle tilt on the hero photo. */
+export function usePointerEffects() {
+  useEffect(() => {
+    if (prefersReducedMotion() || !window.matchMedia('(pointer: fine)').matches) return;
+    let frame = 0;
+    let last: PointerEvent | null = null;
+    const apply = () => {
+      frame = 0;
+      const e = last;
+      if (!e) return;
+      const glow = document.querySelector<HTMLElement>('.bd-pointer');
+      if (glow) {
+        glow.style.opacity = '1';
+        glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+      }
+      const card = e.target instanceof Element ? e.target.closest<HTMLElement>('.spot') : null;
+      if (card) {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+      }
+      document.querySelectorAll<HTMLElement>('[data-tilt]').forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > window.innerHeight) return;
+        const clamp = (v: number) => Math.max(-1, Math.min(1, v));
+        el.style.setProperty('--tx', clamp((e.clientX - (r.left + r.width / 2)) / window.innerWidth * 2).toFixed(3));
+        el.style.setProperty('--ty', clamp((e.clientY - (r.top + r.height / 2)) / window.innerHeight * 2).toFixed(3));
+      });
+    };
+    const onMove = (e: PointerEvent) => { last = e; if (!frame) frame = requestAnimationFrame(apply); };
+    window.addEventListener('pointermove', onMove, { passive: true });
+    return () => { window.removeEventListener('pointermove', onMove); if (frame) cancelAnimationFrame(frame); };
+  }, []);
 }

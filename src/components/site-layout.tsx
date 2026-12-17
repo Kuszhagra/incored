@@ -3,7 +3,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowUpRight, ArrowRight, Menu, X } from 'lucide-react';
 import logo from '@/assets/incored-logo.png.asset.json';
 import { vybora } from '@/lib/site-content';
-import { useScrollReveal } from './motion';
+import { usePointerEffects, useScrollReveal } from './motion';
 
 export const nav = [
   { to: '/', label: 'Home' },
@@ -34,6 +34,7 @@ export function SiteHeader() {
   const [ready, setReady] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   useScrollReveal();
+  usePointerEffects();
   useEffect(() => {
     setReady(true);
     const onScroll = () => setScrolled(window.scrollY > 24);
