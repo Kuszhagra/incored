@@ -17,4 +17,10 @@ export const pages = {
  academic:{eyebrow:'ACADEMIC PARTNERS',title:'Knowledge grows when institutions collaborate.',intro:'We connect universities, academic organisations, EdTech companies and training providers with institutions seeking to expand their educational offerings.',heading:'Explore collaborations in',items:['Professional certifications','Technical and non-technical training','University partnerships','Skill development programmes','Research and academic initiatives','Workshops and knowledge exchange'],cta:'Collaborate With INCored'},
  events:{eyebrow:'EVENTS & INITIATIVES',title:'Bringing campuses, communities & industries together.',intro:'From educational initiatives to large-scale campus experiences, we create platforms that encourage interaction, learning and collaboration.',heading:'Our event ecosystem',items:['Education fairs and admission expos','Technical festivals and hackathons','Corporate interaction programmes','Entrepreneurship summits','Industry visits and conferences','Campus activations and promotional events'],cta:'Explore Collaborations'},
 } as const;
+export const vybora = {
+  name: 'Vybora',
+  url: 'https://vybora.in',
+  tagline: 'Campus Culture × Creator Influence',
+  text: 'Every INCored event — education fairs, technical festivals, hackathons, entrepreneurship summits and campus activations — is conceived and produced with Vybora, our events partner.',
+} as const;
 export function pageHead(title:string,description:string){return {meta:[{title:`${title} | INCored`},{name:'description',content:description},{property:'og:title',content:`${title} | INCored`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};}

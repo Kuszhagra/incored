@@ -3,7 +3,7 @@ import type { CSSProperties } from 'react';
 import { ArrowRight, ArrowUpRight, GraduationCap, BriefcaseBusiness, Handshake, Users } from 'lucide-react';
 import campus from '@/assets/incored-campus.webp.asset.json';
 import colonnade from '@/assets/incored-colonnade.webp.asset.json';
-import { pageHead } from '@/lib/site-content';
+import { pageHead, vybora } from '@/lib/site-content';
 import { ConnectBanner } from '@/components/site-layout';
 import { CountUp } from '@/components/motion';
 
@@ -68,6 +68,7 @@ function Home() {
           We provide <em>colleges</em> with companies, <em>companies</em> with colleges and <em>students</em> with opportunities.
         </p>
         <p className="manifesto-note">Not just another consultancy or marketing agency.</p>
+        <p className="manifesto-partner">Events &amp; initiatives are delivered with <a href={vybora.url} target="_blank" rel="noopener noreferrer">{vybora.name}</a>.</p>
       </section>
 
       <section className="what-section wrap">

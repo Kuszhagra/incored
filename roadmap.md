@@ -5,3 +5,4 @@
 - [ ] Add the real contact email when provided; currently waiting for the owner.
 - [x] Fix the logo alignment in the top bar.
 - [x] Animate the phone menu when it closes, matching the opening.
+- [x] Name Vybora as the events partner and link to vybora.in.

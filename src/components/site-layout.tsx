@@ -2,6 +2,7 @@ import { Link } from '@tanstack/react-router';
 import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowUpRight, ArrowRight, Menu, X } from 'lucide-react';
 import logo from '@/assets/incored-logo.png.asset.json';
+import { vybora } from '@/lib/site-content';
 import { useScrollReveal } from './motion';
 
 export const nav = [
@@ -76,6 +77,7 @@ export function SiteFooter() {
         <div>
           <h4>OUR ECOSYSTEM</h4>
           <Link to="/institutions">For Institutions</Link><Link to="/students">For Students</Link><Link to="/industry">For Corporates & Industry</Link><Link to="/academic">Academic Partners</Link>
+          <a href={vybora.url} target="_blank" rel="noopener noreferrer">Events Partner: {vybora.name}</a>
         </div>
         <div>
           <h4>LET’S BUILD WHAT’S NEXT</h4>

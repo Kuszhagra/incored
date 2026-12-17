@@ -4,7 +4,7 @@ const REVEAL_SELECTOR = [
   '.ecosystem-strip > div', '.manifesto > *', '.section-heading', '.pillar', '.all-services', '.about-image', '.about-copy',
   '.numbers-strip > *', '.audience-section > .eyebrow', '.audience-section > h2', '.audience-row', '.connect-banner',
   '.content-section > div:first-child', '.item-list > div', '.vision-grid article', '.partnership-note',
-  '.services-list details', '.process-list article', '.process-list > h3', '.contact-section > h2',
+  '.services-list details', '.process-list article', '.process-list > h3', '.contact-section > h2', '.partner-panel',
   '.contact-grid article', '.contact-pending', '.footer-grid > div',
 ].join(',');
 

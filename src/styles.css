@@ -360,6 +360,20 @@ main{animation:page-in .6s ease backwards}
 .partnership-note small{display:block;max-width:860px;font-size:13px;line-height:1.6;color:color-mix(in oklch,var(--ink) 62%,transparent);border-top:1px solid var(--line-dark);padding-top:20px}
 .disclaimer{font-size:14px;color:var(--soft);padding-bottom:72px}
 
+/* Events partner */
+.partner-section{padding-bottom:var(--section)}
+.partner-panel{background:var(--paper);color:var(--ink);border-radius:8px;padding:clamp(32px,5vw,72px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.partner-panel .eyebrow{color:var(--copper-deep)}
+.partner-wordmark{display:block;font-family:var(--font-heading);font-weight:300;font-size:clamp(48px,6.4vw,92px);line-height:1;letter-spacing:.05em;margin-top:24px}
+.partner-tagline{display:block;margin-top:18px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:color-mix(in oklch,var(--ink) 58%,transparent)}
+.partner-body p{font-size:17px;line-height:1.65;color:color-mix(in oklch,var(--ink) 76%,transparent);max-width:560px}
+.partner-body .button{margin-top:32px}
+.partner-panel .button.outline{border-color:color-mix(in oklch,var(--ink) 35%,transparent);color:var(--ink)}
+.partner-panel .button.outline:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.manifesto-partner{font-size:15px;color:var(--soft);margin-top:18px}
+.manifesto-partner a{color:var(--copper);border-bottom:1px solid color-mix(in oklch,var(--copper) 45%,transparent);transition:border-color .3s}
+.manifesto-partner a:hover{border-color:var(--copper)}
+
 /* Services */
 .services-list{padding-block:clamp(24px,4vw,56px) var(--section)}
 .services-list details{border-bottom:1px solid var(--line)}
@@ -440,6 +454,7 @@ main{animation:page-in .6s ease backwards}
   .footer-grid{grid-template-columns:1fr 1fr}
   .content-section{grid-template-columns:1fr}
   .content-section>div:first-child{position:static}
+  .partner-panel{grid-template-columns:1fr;gap:36px}
   .process-list article{grid-template-columns:72px 1fr;gap:10px 20px}
   .process-list article p{grid-column:2}
 }
