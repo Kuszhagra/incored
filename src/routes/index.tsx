@@ -2,7 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router';
 import type { CSSProperties } from 'react';
 import { ArrowRight, ArrowUpRight, GraduationCap, BriefcaseBusiness, Handshake, Users } from 'lucide-react';
 import campus from '@/assets/incored-campus.webp.asset.json';
-import colonnade from '@/assets/incored-colonnade.webp.asset.json';
+import walkway from '@/assets/incored-campus-walkway.webp.asset.json';
 import { pageHead, vybora } from '@/lib/site-content';
 import { ConnectBanner } from '@/components/site-layout';
 import { CountUp } from '@/components/motion';
@@ -49,7 +49,7 @@ function Home() {
         <div className="hero-art">
           <div className="arch-outline" />
           <div className="hero-photo">
-            <img src={campus.url} alt="A contemporary university campus surrounded by landscaped gardens" fetchPriority="high" />
+            <img src={campus.url} alt="A contemporary university campus surrounded by landscaped gardens" fetchPriority="high" width={1536} height={1024} />
           </div>
           <div className="photo-caption"><span>THE FUTURE IS CONNECTED</span><ArrowUpRight size={20} /></div>
         </div>
@@ -89,20 +89,18 @@ function Home() {
         <Link to="/services" className="text-link all-services">Discover all 8 integrated services <ArrowRight size={17} /></Link>
       </section>
 
-      <div className="band-cream">
-        <section className="about-section wrap">
-          <div className="about-image">
-            <img src={colonnade.url} alt="A sunlit sandstone colonnade on a university campus" loading="lazy" width={1152} height={1440} />
-          </div>
-          <div className="about-copy">
-            <span className="eyebrow">THE INCORED APPROACH</span>
-            <h2>Colleges focus on education. <em>We build everything around it.</em></h2>
-            <p className="lead">More than a service provider. A growth partner.</p>
-            <p>By bringing admissions, marketing, industry relationships and student development under one ecosystem, we help institutions focus on what they do best: education.</p>
-            <Link to="/about" className="button outline">Get to Know INCored <ArrowUpRight size={17} /></Link>
-          </div>
-        </section>
-      </div>
+      <section className="about-section wrap">
+        <div className="about-image">
+          <img src={walkway.url} alt="A covered walkway along the same contemporary sandstone university campus" loading="lazy" width={1152} height={1440} />
+        </div>
+        <div className="about-copy">
+          <span className="eyebrow">THE INCORED APPROACH</span>
+          <h2>Colleges focus on education. <em>We build everything around it.</em></h2>
+          <p className="lead">More than a service provider. A growth partner.</p>
+          <p>By bringing admissions, marketing, industry relationships and student development under one ecosystem, we help institutions focus on what they do best: education.</p>
+          <Link to="/about" className="button outline">Get to Know INCored <ArrowUpRight size={17} /></Link>
+        </div>
+      </section>
 
       <section className="numbers-strip wrap">
         <div><strong><CountUp value={360} suffix="°" /></strong><span className="label">Institutional growth</span></div>
