@@ -46,7 +46,7 @@ export function SiteHeader() {
     <header className="site-header" data-scrolled={scrolled}>
       <span className="scroll-progress" aria-hidden="true" />
       <div className="wrap header-inner">
-        <Link to="/" aria-label="INCored home" className="brand"><img src={logo.url} alt="incored" width={820} height={422} /></Link>
+        <Link to="/" aria-label="incored home" className="brand"><img src={logo.url} alt="incored" width={820} height={422} /></Link>
         <nav className="main-nav" aria-label="Main navigation">
           {nav.map((n) => <Link key={n.to} to={n.to} activeProps={{ className: 'active' }} activeOptions={{ exact: true }}>{n.label}</Link>)}
         </nav>
@@ -86,7 +86,7 @@ export function SiteFooter() {
           <Link to="/contact" className="text-link">Partner With Us <ArrowUpRight size={16} /></Link>
         </div>
       </div>
-      <div className="wrap footer-bottom"><small>© 2026 INCored. All Rights Reserved.</small><small>Education. Industry. Opportunity.</small></div>
+      <div className="wrap footer-bottom"><small>© 2026 incored. All Rights Reserved.</small><small>Education. Industry. Opportunity.</small></div>
     </footer>
   );
 }

@@ -4,7 +4,7 @@ import { pageHead } from '@/lib/site-content';
 import { PageIntro } from '@/components/page-intro';
 
 export const Route = createFileRoute('/contact')({
-  head: () => pageHead('Contact Us', 'Connect with INCored for institutional partnerships, corporate collaborations, academic partnerships and general enquiries.'),
+  head: () => pageHead('Contact Us', 'Connect with incored for institutional partnerships, corporate collaborations, academic partnerships and general enquiries.'),
   component: Contact,
 });
 

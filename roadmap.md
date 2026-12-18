@@ -7,3 +7,4 @@
 - [x] Animate the phone menu when it closes, matching the opening.
 - [x] Name Vybora as the events partner and link to vybora.in.
 - [x] Rework every page with a layered background, interactive ecosystem diagram, moving service strip, cards and richer motion.
+- [x] Add the bottom-left logo watermark and use lowercase incored throughout the website.

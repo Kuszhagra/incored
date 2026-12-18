@@ -83,10 +83,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "INCored — Beyond Admissions. Beyond Boundaries." },
+      { title: "incored — Beyond Admissions. Beyond Boundaries." },
       { name: "description", content: "An integrated institutional growth and career development ecosystem." },
-      { name: "author", content: "INCored" },
-      { property: "og:title", content: "INCored — Beyond Admissions. Beyond Boundaries." },
+      { name: "author", content: "incored" },
+      { property: "og:title", content: "incored — Beyond Admissions. Beyond Boundaries." },
       { property: "og:description", content: "An integrated institutional growth and career development ecosystem." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

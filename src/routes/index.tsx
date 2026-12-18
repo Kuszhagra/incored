@@ -11,7 +11,7 @@ import { EcosystemDiagram } from '@/components/ecosystem-diagram';
 import { serviceIcon } from '@/components/service-icons';
 
 export const Route = createFileRoute('/')({
-  head: () => pageHead('Beyond Admissions. Beyond Boundaries.', 'INCored connects educational institutions, students and industry through integrated institutional growth and career development.'),
+  head: () => pageHead('Beyond Admissions. Beyond Boundaries.', 'incored connects educational institutions, students and industry through integrated institutional growth and career development.'),
   component: Home,
 });
 
@@ -121,11 +121,11 @@ function Home() {
           <img src={walkway.url} alt="A covered walkway along the same contemporary sandstone university campus" loading="lazy" width={1152} height={1440} />
         </div>
         <div className="about-copy">
-          <span className="eyebrow">THE INCORED APPROACH</span>
+          <span className="eyebrow">THE incored APPROACH</span>
           <h2>Colleges focus on education. <em>We build everything around it.</em></h2>
           <p className="lead">More than a service provider. A growth partner.</p>
           <p>By bringing admissions, marketing, industry relationships and student development under one ecosystem, we help institutions focus on what they do best: education.</p>
-          <Link to="/about" className="button outline">Get to Know INCored <ArrowUpRight size={17} /></Link>
+          <Link to="/about" className="button outline">Get to Know incored <ArrowUpRight size={17} /></Link>
         </div>
       </section>
 

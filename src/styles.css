@@ -476,6 +476,8 @@ main{animation:page-in .6s ease backwards}
 /* Moving canvas behind every page */
 .backdrop{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .backdrop>span{position:absolute;display:block}
+.bd-mark{left:clamp(12px,2vw,28px);bottom:-18px;height:clamp(240px,34vh,420px);width:clamp(156px,22.16vh,274px);opacity:.065;clip-path:polygon(0 0,100% 0,100% 64%,80% 64%,80% 100%,0 100%)}
+.bd-mark img{display:block;height:100%;width:auto;max-width:none}
 .bd-glow{border-radius:50%}
 .bd-glow.a{width:72vmax;height:72vmax;left:-24vmax;top:-30vmax;background:radial-gradient(circle,color-mix(in oklch,var(--copper) 21%,transparent),transparent 64%);animation:float-a 26s ease-in-out infinite alternate}
 .bd-glow.b{width:68vmax;height:68vmax;right:-26vmax;top:12vh;background:radial-gradient(circle,color-mix(in oklch,var(--blue) 42%,transparent),transparent 64%);animation:float-b 32s ease-in-out infinite alternate}

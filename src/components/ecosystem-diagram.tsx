@@ -29,7 +29,7 @@ export function EcosystemDiagram() {
             <line key={n.id} x1={n.x} y1={n.y} x2={HUB.x} y2={HUB.y} className={n.id === activeId ? 'on spoke' : 'spoke'} />
           ))}
         </svg>
-        <div className="eco-hub"><img src={logo.url} alt="INCored" width={820} height={422} loading="lazy" /></div>
+        <div className="eco-hub"><img src={logo.url} alt="incored" width={820} height={422} loading="lazy" /></div>
         {nodes.map((n) => (
           <button
             key={n.id}
