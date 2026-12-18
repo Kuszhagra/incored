@@ -3,6 +3,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowUpRight, ArrowRight, Menu, X } from 'lucide-react';
 import logo from '@/assets/incored-logo.png.asset.json';
 import { vybora } from '@/lib/site-content';
+import { InstagramLink } from './instagram-link';
 import { usePointerEffects, useScrollReveal } from './motion';
 
 export const nav = [
@@ -70,6 +71,7 @@ export function SiteFooter() {
           <Link to="/" className="brand"><img src={logo.url} alt="incored" width={820} height={422} loading="lazy" /></Link>
           <p>Beyond Admissions.<br />Beyond Boundaries.</p>
           <small>Building Institutions. Connecting Industries.<br />Creating Opportunities.</small>
+          <InstagramLink />
         </div>
         <div>
           <h4>EXPLORE</h4>

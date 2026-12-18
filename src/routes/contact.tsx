@@ -1,6 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { ArrowUpRight, Building2, Handshake, Globe2, MessageCircle } from 'lucide-react';
-import { pageHead } from '@/lib/site-content';
+import { instagram, pageHead } from '@/lib/site-content';
+import { InstagramLink } from '@/components/instagram-link';
 import { PageIntro } from '@/components/page-intro';
 
 export const Route = createFileRoute('/contact')({
@@ -33,6 +34,7 @@ function Contact() {
           <span className="eyebrow">CONTACT INFORMATION</span>
           <p>Our direct contact details will be available here soon.</p>
           <small>Please check back for our partnership and enquiry email.</small>
+          <InstagramLink>Follow {instagram.handle} on Instagram</InstagramLink>
         </div>
       </section>
     </main>

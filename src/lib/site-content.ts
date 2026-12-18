@@ -23,5 +23,9 @@ export const vybora = {
   tagline: 'Campus Culture × Creator Influence',
   text: 'Every incored event — education fairs, technical festivals, hackathons, entrepreneurship summits and campus activations — is conceived and produced with Vybora, our events partner.',
 } as const;
+export const instagram = {
+  handle: '@incored.in',
+  url: 'https://www.instagram.com/incored.in/',
+} as const;
 export function pageHead(title:string,description:string){return {meta:[{title:`${title} | incored`},{name:'description',content:description},{property:'og:title',content:`${title} | incored`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]};}
 export const marqueeWords = ['Admissions', 'Branding', 'Internships', 'Placements', 'Industry visits', 'Campus events', 'Skill development', 'Entrepreneurship'] as const;

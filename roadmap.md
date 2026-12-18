@@ -8,3 +8,4 @@
 - [x] Name Vybora as the events partner and link to vybora.in.
 - [x] Rework every page with a layered background, interactive ecosystem diagram, moving service strip, cards and richer motion.
 - [x] Add the bottom-left logo watermark and use lowercase incored throughout the website.
+- [x] Add the Instagram handle @incored.in to the footer and Contact page.
