@@ -33,3 +33,4 @@ use the editor.
 - Use TanStack Start file routes for each public content page and shared header/footer in the root layout, so pages have distinct URLs and metadata.
 - Keep the supplied static brand content in src/lib/site-content.ts and reusable presentation in src/components; no account or persistent-data layer is needed for the brochure website.
 - Keep site images as files in public/images, referenced through src/lib/images.ts, not as Lovable CDN asset pointers: the site is hosted on Vercel, where /__l5e asset URLs return 404.
+- Send browser security headers from src/lib/security-headers.ts via src/server.ts only when the VERCEL env var is set (static files get theirs from vercel.json), because the Lovable preview is framed by the editor and frame-ancestors would blank it.

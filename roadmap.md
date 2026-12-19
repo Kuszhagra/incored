@@ -9,3 +9,4 @@
 - [x] Rework every page with a layered background, interactive ecosystem diagram, moving service strip, cards and richer motion.
 - [x] Add the bottom-left logo watermark and use lowercase incored throughout the website.
 - [x] Add the Instagram handle @incored.in to the footer and Contact page.
+- Security: semver updated to 6.3.2 (dependency scan clean); browser security headers added for the Vercel site — confirm on https://www.incored.in after deploy.
