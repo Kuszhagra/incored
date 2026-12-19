@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowUpRight, BriefcaseBusiness, GraduationCap, Users } from 'lucide-react';
-import logo from '@/assets/incored-logo.png.asset.json';
+import { logo } from '@/lib/images';
 
 const HUB = { x: 50, y: 57 } as const;
 const nodes = [

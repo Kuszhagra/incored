@@ -1,4 +1,4 @@
-import logo from '@/assets/incored-logo.png.asset.json';
+import { logo } from '@/lib/images';
 
 /** The moving navy canvas behind every page: soft glows, a faint drawing grid and paper grain. */
 export function Backdrop() {

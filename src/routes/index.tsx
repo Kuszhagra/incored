@@ -1,8 +1,7 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
 import type { CSSProperties } from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, GraduationCap, BriefcaseBusiness, Users } from 'lucide-react';
-import campus from '@/assets/incored-campus.webp.asset.json';
-import walkway from '@/assets/incored-campus-walkway.webp.asset.json';
+import { campus, walkway } from '@/lib/images';
 import { marqueeWords, pageHead, services, steps, vybora } from '@/lib/site-content';
 import { ConnectBanner } from '@/components/site-layout';
 import { CountUp } from '@/components/motion';

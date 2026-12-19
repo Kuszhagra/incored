@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowUpRight, ArrowRight, Menu, X } from 'lucide-react';
-import logo from '@/assets/incored-logo.png.asset.json';
+import { logo } from '@/lib/images';
 import { vybora } from '@/lib/site-content';
 import { InstagramLink } from './instagram-link';
 import { usePointerEffects, useScrollReveal } from './motion';
